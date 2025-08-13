@@ -5,6 +5,8 @@ import Constants from 'expo-constants';
 import 'react-native-url-polyfill/auto';
 
 // Usar directamente las credenciales reales
+const finalUrl = 'tu url'
+const finalKey = 'tukey'
 
 console.log('🔧 Supabase configured with URL:', finalUrl);
 
