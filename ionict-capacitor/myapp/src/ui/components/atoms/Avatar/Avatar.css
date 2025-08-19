@@ -1,0 +1,20 @@
+.custom-avatar {
+  margin: 0;
+}
+
+.custom-avatar--small {
+  --size: 40px;
+}
+
+.custom-avatar--medium {
+  --size: 60px;
+}
+
+.custom-avatar--large {
+  --size: 100px;
+}
+
+.custom-avatar img {
+  object-fit: cover;
+  border-radius: 50%;
+}

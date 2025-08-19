@@ -1,0 +1,56 @@
+.user-profile {
+  padding: 16px;
+  padding-bottom: 100px; /* Espacio para el tab bar */
+}
+
+.user-profile-header {
+  margin-bottom: 16px;
+}
+
+.user-profile-header-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.user-profile-avatar {
+  flex-shrink: 0;
+}
+
+.user-profile-info {
+  flex: 1;
+  min-width: 0; /* Para permitir text wrap */
+}
+
+.user-profile-info ion-card-title {
+  font-size: 1.5em;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.user-profile-info ion-card-subtitle {
+  font-size: 1em;
+  opacity: 0.8;
+}
+
+.contributions-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.contributions-chips ion-chip {
+  margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  .user-profile-header-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .user-profile-info {
+    width: 100%;
+  }
+}
